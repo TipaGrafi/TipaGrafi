@@ -1,0 +1,145 @@
+
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ТипаГрафы - Печать на одежде и наклейки</title>
+<style>
+  body {
+    margin: 0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; color: #222;
+  }
+  header {
+    background: #000; color: #fff; padding: 15px 20px; display: flex; align-items: center; gap: 15px;
+  }
+  header img {
+    height: 60px;
+  }
+  header h1 {
+    font-size: 1.8rem; margin: 0;
+  }
+  nav {
+    background: #111; text-align: center; padding: 10px 0;
+  }
+  nav a {
+    color: #fff; text-decoration: none; font-weight: 600; padding: 10px 18px; display: inline-block;
+  }
+  nav a:hover {
+    background: #333;
+    border-radius: 4px;
+  }
+  main {
+    max-width: 900px; margin: 20px auto; padding: 0 20px; background: #fff; border-radius: 6px; box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  }
+  section {
+    margin-bottom: 30px;
+  }
+  h2 {
+    color: #111; border-bottom: 2px solid #000; padding-bottom: 6px; margin-bottom: 12px; font-weight: 700;
+  }
+  ul {
+    list-style: none; padding-left: 0;
+  }
+  ul li {
+    padding-left: 18px; text-indent: -14px; margin-bottom: 8px; position: relative;
+  }
+  ul li::before {
+    content: "•"; color: #0077cc; position: absolute; left: 0; font-weight: bold;
+  }
+  .advantages li::before {
+    content: "✓"; color: green;
+  }
+  footer {
+    background: #000; color: #888; text-align: center; padding: 15px 10px; font-size: 0.9rem;
+  }
+  .contact a {
+    color: #0077cc; text-decoration: none; font-weight: 700;
+  }
+  .contact a:hover {
+    text-decoration: underline;
+  }
+  .logo-container {
+    text-align: center;
+    margin: 25px 0;
+  }
+  .logo-container img {
+    max-width: 180px;
+    height: auto;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="ТипаГрафы логотип" />
+  <h1>ТипаГрафы</h1>
+</header>
+
+<nav>
+  <a href="#about">О компании</a>
+  <a href="#products">Продукция</a>
+  <a href="#advantages">Преимущества</a>
+  <a href="#order">Как заказать</a>
+  <a href="#contact">Контакты</a>
+</nav>
+
+<main>
+
+  <div class="logo-container">
+    <img src="logo.png" alt="Логотип ТипаГрафы" />
+  </div>
+
+  <section id="about">
+    <h2>🎨 ТипаГрафы — твоя мастерская крутых принтов!</h2>
+    <p>Устали от однотипных вещей? Мы превращаем банальное в яркое и запоминающееся!</p>
+  </section>
+
+  <section id="products">
+    <h2>Что у нас есть</h2>
+    <ul>
+      <li>Стильная одежда: футболки и худи с принтами из нашей коллекции или с вашим индивидуальным дизайном</li>
+      <li>Крутая посуда: кружки и тарелки, которые захочется показать всем</li>
+      <li>Термонаклейки: для самостоятельного нанесения на одежду — просто нагрей и прижми!</li>
+      <li>Фото-магия: превратим вас в звезду с профессиональной обработкой</li>
+      <li>Наклейки-находки: для всего, что требует индивидуальности</li>
+    </ul>
+  </section>
+
+  <section id="advantages">
+    <h2>Наше преимущество</h2>
+    <ul class="advantages">
+      <li>Работаем быстро и с душой</li>
+      <li>Используем только качественные материалы</li>
+      <li>Делаем всё, чтобы ваш заказ превзошел ожидания</li>
+    </ul>
+  </section>
+
+  <section id="order">
+    <h2>Как заказать</h2>
+    <p>Просто напишите нашему менеджеру <a href="https://t.me/Tipa_GrafZ" target="_blank">@Tipa_GrafZ🤖</a></p>
+  </section>
+
+  <section id="bonus">
+    <h2>🎁 А ещё</h2>
+    <ul>
+      <li>Регулярно проводим акции</li>
+      <li>Делаем крутые коллаборации</li>
+      <li>Делимся идеями для дизайна</li>
+      <li>Помогаем с созданием принтов</li>
+    </ul>
+  </section>
+
+  <section id="footer-hashtags">
+    <p>Создаём стиль вместе с вами! 🎭</p>
+    <p>#типография #печатьнаодежде #крутаяпосуда #наклейки #индивидуальныйдизайн #термонаклейки</p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2024 ТипаГрафы — Все права защищены
+</footer>
+
+</body>
+</html>
+
+
